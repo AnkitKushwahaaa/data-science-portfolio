@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data science portfolio of Ankit Kushwaha">
+  <title>Ankit Kushwaha | Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#top">AK<span>.</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-cta" href="#contact">Let's talk</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Available for opportunities</p>
+        <h1 id="hero-title">Turning data into <em>clear decisions.</em></h1>
+        <p class="hero-lede">I’m Ankit Kushwaha, a data science enthusiast focused on machine learning, analytics, and building practical solutions that create measurable impact.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View my work <span>↗</span></a>
+          <a class="button button-secondary" href="mailto:ankit.kushwaha@example.com">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Data science illustration">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="chart-card">
+          <div class="chart-head"><span>Model performance</span><strong>94.2%</strong></div>
+          <div class="chart">
+            <div class="bar" style="--h:42%"></div><div class="bar" style="--h:58%"></div><div class="bar" style="--h:48%"></div><div class="bar" style="--h:72%"></div><div class="bar" style="--h:64%"></div><div class="bar" style="--h:82%"></div><div class="bar active" style="--h:94%"></div>
+          </div>
+        </div>
+        <div class="metric-card"><span>Insights generated</span><strong>1.2K+</strong></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Portfolio highlights">
+      <div><strong>10+</strong><span>Projects completed</span></div>
+      <div><strong>5+</strong><span>Tools & frameworks</span></div>
+      <div><strong>100%</strong><span>Curiosity driven</span></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p>01 / About</p><h2>From raw data to <em>real insight.</em></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I transform complex information into understandable stories and reliable models.</p>
+        <div class="about-copy"><p>I work across the data science lifecycle—from collecting and cleaning data to exploratory analysis, feature engineering, modeling, evaluation, and communication.</p><p>My approach combines technical depth with a strong focus on the problem, so every analysis leads to a useful and actionable outcome.</p></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p>02 / Selected work</p><h2>Projects that solve <em>real problems.</em></h2></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-art art-one"><div class="window"><span></span><span></span><span></span><div class="window-chart"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="project-body"><div class="project-meta"><span>Machine learning</span><span>Featured</span></div><h3>Customer Churn Prediction</h3><p>Built a predictive pipeline to identify customers at risk of leaving, using feature engineering and classification models.</p><div class="tags"><span>Python</span><span>Scikit-learn</span><span>Pandas</span></div><a href="#" aria-label="View Customer Churn Prediction project">View project <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-two"><div class="mini-map"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="project-body"><div class="project-meta"><span>Data analytics</span></div><h3>Sales Intelligence Dashboard</h3><p>An interactive view of revenue, customer segments, and regional performance for faster business decisions.</p><div class="tags"><span>SQL</span><span>Power BI</span><span>Python</span></div><a href="#" aria-label="View Sales Intelligence Dashboard project">View project <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-three"><div class="text-scan">NLP <span>sentiment</span></div></div>
+          <div class="project-body"><div class="project-meta"><span>Natural language processing</span></div><h3>Product Review Analyzer</h3><p>Analyzed customer feedback to uncover recurring themes and sentiment patterns across product categories.</p><div class="tags"><span>Python</span><span>NLP</span><span>Visualization</span></div><a href="#" aria-label="View Product Review Analyzer project">View project <b>↗</b></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p>03 / Expertise</p><h2>Tools for every <em>stage.</em></h2></div>
+      <div class="skills-grid">
+        <div class="skill-group"><span>01</span><h3>Languages</h3><p>Python · SQL · R</p></div>
+        <div class="skill-group"><span>02</span><h3>Data & ML</h3><p>Pandas · NumPy · Scikit-learn</p></div>
+        <div class="skill-group"><span>03</span><h3>Visualization</h3><p>Power BI · Tableau · Matplotlib</p></div>
+        <div class="skill-group"><span>04</span><h3>Development</h3><p>Git · Jupyter · APIs</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p>Have a project or opportunity?</p>
+      <h2>Let’s turn data into <em>something meaningful.</em></h2>
+      <a class="button button-light" href="mailto:ankit.kushwaha@example.com">Start a conversation <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top">AK<span>.</span></a><p>© 2026 Ankit Kushwaha</p><div><a href="#" aria-label="GitHub">GitHub</a><a href="#" aria-label="LinkedIn">LinkedIn</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
